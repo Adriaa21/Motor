@@ -22,7 +22,10 @@
     <Filter Include="Source Files\imgui">
       <UniqueIdentifier>{e449d2a7-8f1b-41ca-9311-d6ce6d578b6d}</UniqueIdentifier>
     </Filter>
-    <Filter Include="Source Files\utilitats">
+    <Filter Include="Source Files\Act_2">
+      <UniqueIdentifier>{a8ae806b-bb5a-4348-8c57-9f0ca6c5d13d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Act_1">
       <UniqueIdentifier>{0da2229a-9585-4b95-8672-c6ad49d4e8d4}</UniqueIdentifier>
     </Filter>
   </ItemGroup>
@@ -52,7 +55,19 @@
       <Filter>Source Files\imgui</Filter>
     </ClCompile>
     <ClCompile Include="vectors.cpp">
-      <Filter>Source Files\utilitats</Filter>
+      <Filter>Source Files\Act_1</Filter>
+    </ClCompile>
+    <ClCompile Include="Motor.cpp">
+      <Filter>Source Files\Act_2</Filter>
+    </ClCompile>
+    <ClCompile Include="Main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Scene.cpp">
+      <Filter>Source Files\Act_2</Filter>
+    </ClCompile>
+    <ClCompile Include="TestScene.cpp">
+      <Filter>Source Files\Act_2</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
@@ -339,7 +354,19 @@
       <Filter>Header Files\sdl3</Filter>
     </ClInclude>
     <ClInclude Include="vectors.h">
-      <Filter>Source Files\utilitats</Filter>
+      <Filter>Source Files\Act_1</Filter>
+    </ClInclude>
+    <ClInclude Include="Motor.h">
+      <Filter>Source Files\Act_2</Filter>
+    </ClInclude>
+    <ClInclude Include="Scene.h">
+      <Filter>Source Files\Act_2</Filter>
+    </ClInclude>
+    <ClInclude Include="GameObject.h">
+      <Filter>Source Files\Act_2</Filter>
+    </ClInclude>
+    <ClInclude Include="TestScene.h">
+      <Filter>Source Files\Act_2</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>
