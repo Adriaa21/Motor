@@ -29,7 +29,6 @@ bool Motor::Init()
     return true; 
 }
 
-// Main loop
 void Motor::Run()
 {
     while (running)
